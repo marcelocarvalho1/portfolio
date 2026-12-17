@@ -5,7 +5,7 @@ const Header = () => {
   const socials = [
     {
       icon: FaWhatsapp,
-      href: "https://wa.me/5585921918622",
+      href: "https://wa.me/5585985393060",
       label: "WhatsApp",
       color: "#25D366",
     },

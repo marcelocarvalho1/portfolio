@@ -14,22 +14,22 @@ import PROJETO1 from "../assets/image.png";
 import PROJETO2 from "../assets/coffee.png";
 import PROJETO3 from "../assets/node.js.png";
 import PROJETO4 from "../assets/sistema-de-gestao.png";
-import PROJETO5 from "../assets/supremus.jpeg";
+import PROJETO5 from "../assets/opaacai.jpg";
 
 const Projects = () => {
   const projects = [
     {
       title: "Drip Store",
       description:
-        "Drip Store é uma loja online especializada na venda de sapatos esportivos...",
+        "Drip Store é uma loja online especializada na venda de sapatos esportivos, com carrossel de produtos, navegação por categorias e layout responsivo.",
       image: PROJETO1,
-      technologies: ["React", "Styled Components", "Vercel"],
+      technologies: ["React", "Vite", "React Router", "Swiper", "Font Awesome"],
       liveUrl: "https://digital-store-omega.vercel.app",
       githubUrl: "https://github.com/marcelocarvalho1/digital-store",
     },
     {
       title: "Coffee",
-      description: "Landing page projetada para uma cafeteria...",
+      description: "Landing page para uma cafeteria com menu responsivo, seções de serviços, história e formulário de contato. Desenvolvida com HTML, CSS e JavaScript puro.",
       image: PROJETO2,
       technologies: ["HTML", "CSS", "JavaScript"],
       liveUrl: "https://marcelocarvalho1.github.io/page-coffee/",
@@ -54,12 +54,13 @@ const Projects = () => {
       githubUrl: "https://github.com/marcelocarvalho1/sistema-de-gestao",
     },
     {
-      title: "Supremus Açaí (WordPress)",
+      title: "Opa Açaí",
       description:
-        "Desenvolvimento de site institucional em WordPress, com foco em identidade visual, SEO e desempenho otimizado. Projeto responsivo e totalmente gerenciável via painel WordPress.",
+        "Plataforma web para açaiteria desenvolvida com React, TypeScript e Vite. Interface moderna com shadcn/ui e Tailwind CSS, dados em tempo real via Firebase e deploy na Vercel.",
       image: PROJETO5,
-      technologies: ["WordPress", "PHP", "Elementor", "CSS"],
-      liveUrl: "https://supremusacai.com/",
+      technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "shadcn/ui", "Firebase", "Vercel"],
+      liveUrl: "https://supremus.vercel.app",
+      githubUrl: "https://github.com/marcelocarvalho1/supremus",
     },
   ];
 
